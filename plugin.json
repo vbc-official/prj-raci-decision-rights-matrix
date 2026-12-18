@@ -1,0 +1,17 @@
+{
+  "name": "prj-raci-decision-rights-matrix",
+  "displayName": "Clarifying Ownership with RACI and RAPID Decision-Rights Matrices (Phân định quyền sở hữu bằng ma trận RACI và RAPID)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/prj-raci-decision-rights-matrix",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Clarifying Ownership with RACI and RAPID Decision-Rights Matrices | Phân định quyền sở hữu bằng ma trận RACI và RAPID - Xây dựng ma trận thực thi RACI và khung quyền quyết định RAPID",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply prj-raci-decision-rights-matrix (Phân định quyền sở hữu bằng ma trận RACI và RAPID) to my current task",
+    "Validate inputs and checklist for prj-raci-decision-rights-matrix"
+  ]
+}
